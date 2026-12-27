@@ -585,7 +585,7 @@ OSREC.CurrencyFormatter = {
 		es_GT: { h: 'es' },
 		es_HN: { h: 'es' },
 		es_IC: { h: 'es' },
-		es_MX: { h: 'es' },
+		es_MX: { p: '!#,##0.00', g: ',', d: '.' },
 		es_NI: { h: 'es' },
 		es_PA: { h: 'es' },
 		es_PE: { h: 'es' },
